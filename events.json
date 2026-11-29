@@ -1,35 +1,7 @@
 {
-  "generatedAt": "2026-11-27T15:04:43.588Z",
-  "count": 19,
+  "generatedAt": "2026-11-29T14:14:51.563Z",
+  "count": 17,
   "events": [
-    {
-      "date": "2026-11-27",
-      "dateLabel": "Nov 27",
-      "title": "Agentic Hackathon: From Research to Commerce",
-      "venue": "The Delta Campus, Donaustraße 44, 12043 Berlin, Germany",
-      "type": "hackathon",
-      "eco": false,
-      "confirmed": true,
-      "desc": "Get up-to-date information at: https://luma.com/research-to-commerce  Address: The Delta Campus Berlin, Germany  Hosted by AI Agents Berlin, Tavily Events & Nebius Developer Community",
-      "url": "https://luma.com/research-to-commerce",
-      "src": "luma.com",
-      "auto": true,
-      "month": "November 2026"
-    },
-    {
-      "date": "2026-11-28",
-      "dateLabel": "Nov 28",
-      "title": "BIG BERLIN HACK - 350+ Builders from all over Europe -€10k Cash Main Prize",
-      "venue": "https://luma.com/event/evt-PYaG9FME34om1Gr",
-      "type": "hackathon",
-      "eco": false,
-      "confirmed": true,
-      "desc": "Get up-to-date information at: https://luma.com/bbh  Address: Check event page for more details.  Hosted by {Tech: Europe} & 3 others",
-      "url": "https://luma.com/bbh",
-      "src": "luma.com",
-      "auto": true,
-      "month": "November 2026"
-    },
     {
       "date": "2026-12-01",
       "dateLabel": "Dec 1",
