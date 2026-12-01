@@ -1,21 +1,7 @@
 {
-  "generatedAt": "2026-11-29T14:14:51.563Z",
-  "count": 17,
+  "generatedAt": "2026-12-01T23:52:19.682Z",
+  "count": 19,
   "events": [
-    {
-      "date": "2026-12-01",
-      "dateLabel": "Dec 1",
-      "title": "[Virtual] Google Agents in Production for Enterprises with Oracle",
-      "venue": "Berlin",
-      "type": "meetup",
-      "eco": false,
-      "confirmed": true,
-      "desc": "Berlin AI Developers Group **Important:** Register on the[ ](https://www.aicamp.ai/event/eventdetails/W2026101209)[Event Website](https://www.aicamp.ai/event/eventdetails/W2026120109) to receive the joining link. (RSVP o",
-      "url": "https://www.meetup.com/berlin-ai-tech-talk/events/317494974/",
-      "src": "meetup.com",
-      "auto": true,
-      "month": "December 2026"
-    },
     {
       "date": "2026-12-02",
       "dateLabel": "Dec 2",
@@ -95,6 +81,20 @@
       "confirmed": true,
       "desc": "PyData Berlin PyData Global 2026 is a 2-day virtual event for the international community of data scientists, data engineers, and developers of data analysis tools to share ideas and learn from each other. During the con",
       "url": "https://www.meetup.com/pydata-berlin/events/317164729/",
+      "src": "meetup.com",
+      "auto": true,
+      "month": "December 2026"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "Dec 10",
+      "title": "🎄🦌❄️ Xmas party for all Berlin Python groups (see link below for registration)",
+      "venue": "Berlin",
+      "type": "meetup",
+      "eco": false,
+      "confirmed": true,
+      "desc": "PyData Berlin **Please use the** [PUB Luma](https://luma.com/ccleo3ms) **event to register :)**  The Python communities in Berlin are diverse. On 10 December, they will all meet again at c-base to celebrate together. Reg",
+      "url": "https://www.meetup.com/pydata-berlin/events/317656209/",
       "src": "meetup.com",
       "auto": true,
       "month": "December 2026"
@@ -184,6 +184,20 @@
       "month": "January 2027"
     },
     {
+      "date": "2027-02-09",
+      "dateLabel": "Feb 9",
+      "title": "Feb 9 - MCP, Agents and Skills Meetup",
+      "venue": "Berlin",
+      "type": "meetup",
+      "eco": true,
+      "confirmed": true,
+      "desc": "Berlin AI Machine Learning and Computer Vision Meetup Join our virtual meetup to hear talks from experts on cutting-edge topics across MCP, Agents and Skills.  **Date, Time and Location**  Feb 09, 2027 9:00 AM - 11:00 AM",
+      "url": "https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-meetup/events/317661770/",
+      "src": "meetup.com",
+      "auto": true,
+      "month": "February 2027"
+    },
+    {
       "date": "2027-02-10",
       "dateLabel": "Feb 10",
       "title": "Feb 10 - Physical AI Meetup: Robot Brains and Models",
@@ -193,6 +207,20 @@
       "confirmed": true,
       "desc": "Berlin AI Machine Learning and Computer Vision Meetup Join us for the Physical AI, ML and Computer Vision Meetup series focused on robotics use cases. In this session we will focus on robot brains and models.  **Date, Ti",
       "url": "https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-meetup/events/317518809/",
+      "src": "meetup.com",
+      "auto": true,
+      "month": "February 2027"
+    },
+    {
+      "date": "2027-02-24",
+      "dateLabel": "Feb 24",
+      "title": "Feb 24 - Physical AI Meetup: Robotic Data Collection",
+      "venue": "Berlin",
+      "type": "meetup",
+      "eco": true,
+      "confirmed": true,
+      "desc": "Berlin AI Machine Learning and Computer Vision Meetup Join us for the Physical AI, ML and Computer Vision Meetup series focused on robotics use cases. In this session we will focus on robotic data collection.  **Date, Ti",
+      "url": "https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-meetup/events/317649808/",
       "src": "meetup.com",
       "auto": true,
       "month": "February 2027"
