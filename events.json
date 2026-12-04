@@ -1,21 +1,7 @@
 {
-  "generatedAt": "2026-12-01T23:52:19.682Z",
+  "generatedAt": "2026-12-04T05:57:05.101Z",
   "count": 19,
   "events": [
-    {
-      "date": "2026-12-02",
-      "dateLabel": "Dec 2",
-      "title": "Accel AI Innovate: Berlin - Hackathon",
-      "venue": "https://luma.com/event/evt-xinYn4Htoqw7gZA",
-      "type": "hackathon",
-      "eco": false,
-      "confirmed": true,
-      "desc": "Get up-to-date information at: https://luma.com/builde-8rnz  Address: Check event page for more details.  Hosted by BuilderBase & 4 others",
-      "url": "https://luma.com/builde-8rnz",
-      "src": "luma.com",
-      "auto": true,
-      "month": "December 2026"
-    },
     {
       "date": "2026-12-04",
       "dateLabel": "Dec 4 & 7",
@@ -88,6 +74,20 @@
     {
       "date": "2026-12-10",
       "dateLabel": "Dec 10",
+      "title": "Agents in Production: Context Engineering",
+      "venue": "Berlin",
+      "type": "meetup",
+      "eco": false,
+      "confirmed": true,
+      "desc": "Berlin AI Developers Group Important: register on [LUMA](https://luma.com/swj3lnol?utm_source=aicampberlin1210) is required for admission. RSVP on meetup is turned off.  An agent is only as good as what's in its context",
+      "url": "https://www.meetup.com/berlin-ai-tech-talk/events/317692923/",
+      "src": "meetup.com",
+      "auto": true,
+      "month": "December 2026"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "Dec 10",
       "title": "🎄🦌❄️ Xmas party for all Berlin Python groups (see link below for registration)",
       "venue": "Berlin",
       "type": "meetup",
@@ -116,7 +116,7 @@
     {
       "date": "2026-12-15",
       "dateLabel": "Dec 15",
-      "title": "Product Search for Agentic Shoppers | Vector Retrieval with Qdrant and UCP",
+      "title": "Agents Don’t Browse Your Store — They Query | Hybrid and Multimodal Vector Search with Qdrant and UCP",
       "venue": "https://luma.com/event/evt-7Hy9ANVYTUgkYPW",
       "type": "meetup",
       "eco": true,
