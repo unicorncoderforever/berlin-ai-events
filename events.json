@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T05:57:05.101Z",
-  "count": 19,
+  "generatedAt": "2026-12-05T14:21:30.347Z",
+  "count": 18,
   "events": [
     {
       "date": "2026-12-04",
@@ -13,20 +13,6 @@
       "desc": "Conference on how AI transforms software development — talks and hands-on workshops on AI-powered engineering practices.",
       "url": "https://aicodingsummit.com/berlin",
       "src": "aicodingsummit.com",
-      "month": "December 2026"
-    },
-    {
-      "date": "2026-12-04",
-      "dateLabel": "Dec 4",
-      "title": "Google AI Deep Dive (Ep 6) - Platform Engineering on GKE using Gemini",
-      "venue": "Berlin",
-      "type": "meetup",
-      "eco": false,
-      "confirmed": true,
-      "desc": "Berlin AI Developers Group **Important**: Register on the [event website](https://www.aicamp.ai/event/eventdetails/W2026120409) to receive the joining link. (rsvp on meetup will NOT receive anything).  This is virtual ev",
-      "url": "https://www.meetup.com/berlin-ai-tech-talk/events/317411558/",
-      "src": "meetup.com",
-      "auto": true,
       "month": "December 2026"
     },
     {
