@@ -1,21 +1,7 @@
 {
-  "generatedAt": "2026-12-07T16:59:18.770Z",
+  "generatedAt": "2026-12-09T18:57:55.566Z",
   "count": 17,
   "events": [
-    {
-      "date": "2026-12-08",
-      "dateLabel": "Dec 8",
-      "title": "Dec 8 - How to Let Long-tail Guide Your 3D Annotation Workshop",
-      "venue": "Berlin",
-      "type": "meetup",
-      "eco": true,
-      "confirmed": true,
-      "desc": "Berlin AI Machine Learning and Computer Vision Meetup Join us on Dec 8 for the “How to Let Long-tail Guide Your 3D Annotation” workshop with [Eric Hofesmann](https://www.linkedin.com/in/eric-hofesmann/).  **Date, Time an",
-      "url": "https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-meetup/events/317415263/",
-      "src": "meetup.com",
-      "auto": true,
-      "month": "December 2026"
-    },
     {
       "date": "2026-12-09",
       "dateLabel": "Dec 9",
@@ -113,6 +99,20 @@
       "src": "meetup.com",
       "auto": true,
       "month": "December 2026"
+    },
+    {
+      "date": "2027-01-13",
+      "dateLabel": "Jan 13",
+      "title": "Jan 13 - Physical AI Meetup: General Purpose Robots",
+      "venue": "Berlin",
+      "type": "meetup",
+      "eco": true,
+      "confirmed": true,
+      "desc": "Berlin AI Machine Learning and Computer Vision Meetup Join us for the Physical AI, ML and Computer Vision Meetup series focused on robotics use cases. This session looks at how robots are learning to take on many jobs, a",
+      "url": "https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-meetup/events/317750280/",
+      "src": "meetup.com",
+      "auto": true,
+      "month": "January 2027"
     },
     {
       "date": "2027-01-14",
