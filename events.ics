@@ -7,90 +7,8 @@ X-WR-CALNAME:Berlin AI Events
 X-WR-CALDESC:Conferences, meetups, and hackathons for AI builders in Berlin.
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-UID:2026-12-09-ai-webinar-diagrid-and-aws-durable-execution-for-agents@berlin-ai-events
-DTSTAMP:20261209T185755Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:AI Webinar (Diagrid and AWS) - Durable Execution for Agents
-DESCRIPTION:Berlin AI Developers Group **Important**: Register on the [even
- t website](https://www.aicamp.ai/event/eventdetails/W2026120910) to receiv
- e the joining link. (rsvp on meetup will NOT receive anything).  This is v
- irtual ev https://www.meetup.com/berlin-ai-tech-talk/events/317414108/ Ful
- l calendar: https://www.berlinaievents.com/?utm_source=ics&utm_medium=cale
- ndar&utm_campaign=subscribe
-LOCATION:Berlin
-URL:https://www.meetup.com/berlin-ai-tech-talk/events/317414108/
-CATEGORIES:MEETUP
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-09-pydata-global-2026@berlin-ai-events
-DTSTAMP:20261209T185755Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:PyData Global 2026
-DESCRIPTION:PyData Berlin PyData Global 2026 is a 2-day virtual event for t
- he international community of data scientists\, data engineers\, and devel
- opers of data analysis tools to share ideas and learn from each other. Dur
- ing the con https://www.meetup.com/pydata-berlin/events/317164729/ Full ca
- lendar: https://www.berlinaievents.com/?utm_source=ics&utm_medium=calendar
- &utm_campaign=subscribe
-LOCATION:Berlin
-URL:https://www.meetup.com/pydata-berlin/events/317164729/
-CATEGORIES:MEETUP
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-agents-in-production-context-engineering@berlin-ai-events
-DTSTAMP:20261209T185755Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Agents in Production: Context Engineering
-DESCRIPTION:Berlin AI Developers Group Important: register on [LUMA](https:
- //luma.com/swj3lnol?utm_source=aicampberlin1210) is required for admission
- . RSVP on meetup is turned off.  An agent is only as good as what's in its
-  context https://www.meetup.com/berlin-ai-tech-talk/events/317692923/ Full
-  calendar: https://www.berlinaievents.com/?utm_source=ics&utm_medium=calen
- dar&utm_campaign=subscribe
-LOCATION:Berlin
-URL:https://www.meetup.com/berlin-ai-tech-talk/events/317692923/
-CATEGORIES:MEETUP
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-xmas-party-for-all-berlin-python-groups-see-link-below-for-registration@berlin-ai-events
-DTSTAMP:20261209T185755Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:🎄🦌❄️ Xmas party for all Berlin Python groups (see link below for 
- registration)
-DESCRIPTION:PyData Berlin **Please use the** [PUB Luma](https://luma.com/cc
- leo3ms) **event to register :)**  The Python communities in Berlin are div
- erse. On 10 December\, they will all meet again at c-base to celebrate tog
- ether. Reg https://www.meetup.com/pydata-berlin/events/317656209/ Full cal
- endar: https://www.berlinaievents.com/?utm_source=ics&utm_medium=calendar&
- utm_campaign=subscribe
-LOCATION:Berlin
-URL:https://www.meetup.com/pydata-berlin/events/317656209/
-CATEGORIES:MEETUP
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-dec-10-ai-ml-and-computer-vision-meetup@berlin-ai-events
-DTSTAMP:20261209T185755Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Dec 10 - AI\, ML and Computer Vision Meetup
-DESCRIPTION:Berlin AI Machine Learning and Computer Vision Meetup Join our 
- virtual meetup to hear talks from experts on cutting-edge topics across AI
- \, ML\, and computer vision.  **Date\, Time and Location**  Dec 10\, 2026 
- 9:00 AM - 11: https://www.meetup.com/berlin-ai-machine-learning-and-comput
- er-vision-meetup/events/316757872/ Full calendar: https://www.berlinaieven
- ts.com/?utm_source=ics&utm_medium=calendar&utm_campaign=subscribe
-LOCATION:Berlin
-URL:https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-m
- eetup/events/316757872/
-CATEGORIES:MEETUP
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-15-agents-don-t-browse-your-store-they-query-hybrid-and-multimodal-vector-search-with-qdrant-and-ucp@berlin-ai-events
-DTSTAMP:20261209T185755Z
+DTSTAMP:20261211T215751Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Agents Don’t Browse Your Store — They Query | Hybrid and Multimodal
@@ -105,7 +23,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-pydata-berlin-2026-december-meetup@berlin-ai-events
-DTSTAMP:20261209T185755Z
+DTSTAMP:20261211T215751Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:PyData Berlin 2026 December Meetup
@@ -121,7 +39,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-jan-13-physical-ai-meetup-general-purpose-robots@berlin-ai-events
-DTSTAMP:20261209T185755Z
+DTSTAMP:20261211T215751Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Jan 13 - Physical AI Meetup: General Purpose Robots
@@ -138,7 +56,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-jan-14-mcp-agents-and-skills-meetup@berlin-ai-events
-DTSTAMP:20261209T185755Z
+DTSTAMP:20261211T215751Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Jan 14 - MCP\, Agents and Skills Meetup
@@ -155,7 +73,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-jan-21-ai-ml-and-computer-vision-meetup@berlin-ai-events
-DTSTAMP:20261209T185755Z
+DTSTAMP:20261211T215751Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Jan 21 - AI\, ML and Computer Vision Meetup
@@ -172,7 +90,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-jan-27-physical-ai-ml-and-computer-vision-meetup-purpose-built-robots@berlin-ai-events
-DTSTAMP:20261209T185755Z
+DTSTAMP:20261211T215751Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Jan 27 - Physical AI\, ML and Computer Vision Meetup: Purpose-Built
@@ -190,7 +108,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-09-feb-9-mcp-agents-and-skills-meetup@berlin-ai-events
-DTSTAMP:20261209T185755Z
+DTSTAMP:20261211T215751Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Feb 9 - MCP\, Agents and Skills Meetup
@@ -207,7 +125,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-10-feb-10-physical-ai-meetup-robot-brains-and-models@berlin-ai-events
-DTSTAMP:20261209T185755Z
+DTSTAMP:20261211T215751Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Feb 10 - Physical AI Meetup: Robot Brains and Models
@@ -224,7 +142,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-24-feb-24-physical-ai-meetup-robotic-data-collection@berlin-ai-events
-DTSTAMP:20261209T185755Z
+DTSTAMP:20261211T215751Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Feb 24 - Physical AI Meetup: Robotic Data Collection
@@ -241,7 +159,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-25-feb-25-mcp-agents-and-skills-meetup@berlin-ai-events
-DTSTAMP:20261209T185755Z
+DTSTAMP:20261211T215751Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Feb 25 - MCP\, Agents and Skills Meetup
@@ -258,7 +176,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-march-10-physical-ai-meetup-robotic-data-quality-and-evaluation@berlin-ai-events
-DTSTAMP:20261209T185755Z
+DTSTAMP:20261211T215751Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:March 10 - Physical AI Meetup: Robotic Data Quality and Evaluation
@@ -274,8 +192,25 @@ URL:https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-m
 CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-03-11-march-11-mcp-agents-and-skills-meetup@berlin-ai-events
+DTSTAMP:20261211T215751Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:March 11 - MCP\, Agents and Skills Meetup
+DESCRIPTION:Berlin AI Machine Learning and Computer Vision Meetup Join our 
+ virtual meetup to hear talks from experts on cutting-edge topics across MC
+ P\, Agents and Skills.  **Date\, Time and Location**  Mar 11\, 2027 9:00 A
+ M - 11:00 AM https://www.meetup.com/berlin-ai-machine-learning-and-compute
+ r-vision-meetup/events/317661514/ Full calendar: https://www.berlinaievent
+ s.com/?utm_source=ics&utm_medium=calendar&utm_campaign=subscribe
+LOCATION:Berlin
+URL:https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-m
+ eetup/events/317661514/
+CATEGORIES:MEETUP
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-03-11-ai-agents-summit-2027@berlin-ai-events
-DTSTAMP:20261209T185755Z
+DTSTAMP:20261211T215751Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:AI Agents Summit 2027
