@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T19:55:44.838Z",
-  "count": 13,
+  "generatedAt": "2026-12-16T01:10:56.590Z",
+  "count": 14,
   "events": [
     {
       "date": "2026-12-15",
@@ -69,6 +69,20 @@
       "desc": "Berlin AI Machine Learning and Computer Vision Meetup Join our virtual meetup to hear talks from experts on cutting-edge topics across AI, ML, and computer vision.  **Date, Time and Location**  Jan 21, 2027 9:00 AM - 11:",
       "url": "https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-meetup/events/317517551/",
       "src": "meetup.com",
+      "auto": true,
+      "month": "January 2027"
+    },
+    {
+      "date": "2027-01-23",
+      "dateLabel": "Jan 23",
+      "title": "Search & Agents Meetup",
+      "venue": "https://luma.com/event/evt-5CX055OgRkGnHdv",
+      "type": "meetup",
+      "eco": true,
+      "confirmed": true,
+      "desc": "Get up-to-date information at: https://luma.com/search-blr  Address: Check event page for more details.  Hosted by Qdrant",
+      "url": "https://luma.com/search-blr",
+      "src": "luma.com",
       "auto": true,
       "month": "January 2027"
     },
