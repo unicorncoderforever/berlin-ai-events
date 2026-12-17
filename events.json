@@ -1,35 +1,7 @@
 {
-  "generatedAt": "2026-12-16T01:10:56.590Z",
-  "count": 14,
+  "generatedAt": "2026-12-17T11:40:35.439Z",
+  "count": 12,
   "events": [
-    {
-      "date": "2026-12-15",
-      "dateLabel": "Dec 15",
-      "title": "Agents Don’t Browse Your Store — They Query | Hybrid and Multimodal Vector Search with Qdrant and UCP",
-      "venue": "https://luma.com/event/evt-7Hy9ANVYTUgkYPW",
-      "type": "meetup",
-      "eco": true,
-      "confirmed": true,
-      "desc": "Get up-to-date information at: https://luma.com/agentic-product-search  Hosted by Qdrant",
-      "url": "https://luma.com/agentic-product-search",
-      "src": "luma.com",
-      "auto": true,
-      "month": "December 2026"
-    },
-    {
-      "date": "2026-12-16",
-      "dateLabel": "Dec 16",
-      "title": "PyData Berlin 2026 December Meetup",
-      "venue": "Berlin",
-      "type": "meetup",
-      "eco": false,
-      "confirmed": true,
-      "desc": "PyData Berlin Welcome to the PyData Berlin December meetup!  **Please register on Luma:** [https://luma.com/3pa09oca](https://luma.com/3pa09oca) We’re using Luma as the sole registration platform for this event. Please r",
-      "url": "https://www.meetup.com/pydata-berlin/events/317605292/",
-      "src": "meetup.com",
-      "auto": true,
-      "month": "December 2026"
-    },
     {
       "date": "2027-01-13",
       "dateLabel": "Jan 13",
@@ -80,7 +52,7 @@
       "type": "meetup",
       "eco": true,
       "confirmed": true,
-      "desc": "Get up-to-date information at: https://luma.com/search-blr  Address: Check event page for more details.  Hosted by Qdrant",
+      "desc": "Get up-to-date information at: https://luma.com/search-blr  Address: Check event page for more details.  Hosted by Qdrant & Geek Room Team",
       "url": "https://luma.com/search-blr",
       "src": "luma.com",
       "auto": true,
