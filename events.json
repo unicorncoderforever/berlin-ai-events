@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T12:18:29.095Z",
-  "count": 12,
+  "generatedAt": "2026-12-25T12:13:25.954Z",
+  "count": 15,
   "events": [
     {
       "date": "2027-01-13",
@@ -13,6 +13,34 @@
       "desc": "Berlin AI Machine Learning and Computer Vision Meetup Join us for the Physical AI, ML and Computer Vision Meetup series focused on robotics use cases. This session looks at how robots are learning to take on many jobs, a",
       "url": "https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-meetup/events/317750280/",
       "src": "meetup.com",
+      "auto": true,
+      "month": "January 2027"
+    },
+    {
+      "date": "2027-01-13",
+      "dateLabel": "Jan 13–27",
+      "title": "Claude Kompakt – \"Vormittagsgruppe\" (Januar 2027)",
+      "venue": "https://luma.com/event/evt-8k1tbXRzG0U4nFM",
+      "type": "meetup",
+      "eco": false,
+      "confirmed": true,
+      "desc": "Get up-to-date information at: https://luma.com/ck-vormittag-jan27  Address: Check event page for more details.",
+      "url": "https://luma.com/ck-vormittag-jan27",
+      "src": "luma.com",
+      "auto": true,
+      "month": "January 2027"
+    },
+    {
+      "date": "2027-01-13",
+      "dateLabel": "Jan 13–27",
+      "title": "Claude Kompakt – \"Nachmittagsgruppe\" (Januar 2027)",
+      "venue": "https://luma.com/event/evt-dgEgFLttrqaypRc",
+      "type": "meetup",
+      "eco": false,
+      "confirmed": true,
+      "desc": "Get up-to-date information at: https://luma.com/ck-nachmittag-jan27  Address: Check event page for more details.",
+      "url": "https://luma.com/ck-nachmittag-jan27",
+      "src": "luma.com",
       "auto": true,
       "month": "January 2027"
     },
@@ -31,6 +59,20 @@
       "month": "January 2027"
     },
     {
+      "date": "2027-01-14",
+      "dateLabel": "Jan 14–28",
+      "title": "Claude Compact: founding group (English)",
+      "venue": "https://luma.com/event/evt-hWWu1jordBecfyB",
+      "type": "meetup",
+      "eco": false,
+      "confirmed": true,
+      "desc": "Get up-to-date information at: https://luma.com/claude-compact-jan27  Address: Check event page for more details.",
+      "url": "https://luma.com/claude-compact-jan27",
+      "src": "luma.com",
+      "auto": true,
+      "month": "January 2027"
+    },
+    {
       "date": "2027-01-21",
       "dateLabel": "Jan 21",
       "title": "Jan 21 - AI, ML and Computer Vision Meetup",
@@ -45,14 +87,14 @@
       "month": "January 2027"
     },
     {
-      "date": "2027-01-23",
-      "dateLabel": "Jan 23",
+      "date": "2027-01-24",
+      "dateLabel": "Jan 24",
       "title": "Search & Agents Meetup",
       "venue": "https://luma.com/event/evt-5CX055OgRkGnHdv",
       "type": "meetup",
       "eco": true,
       "confirmed": true,
-      "desc": "Get up-to-date information at: https://luma.com/search-blr  Address: Check event page for more details.  Hosted by Qdrant & Geek Room Team",
+      "desc": "Get up-to-date information at: https://luma.com/search-blr  Address: Check event page for more details.  Hosted by Qdrant, Geek Room Team & Paytm Community",
       "url": "https://luma.com/search-blr",
       "src": "luma.com",
       "auto": true,

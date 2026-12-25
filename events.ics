@@ -8,7 +8,7 @@ X-WR-CALDESC:Conferences, meetups, and hackathons for AI builders in Berlin.
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:2027-01-13-jan-13-physical-ai-meetup-general-purpose-robots@berlin-ai-events
-DTSTAMP:20261223T121829Z
+DTSTAMP:20261225T121325Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Jan 13 - Physical AI Meetup: General Purpose Robots
@@ -24,8 +24,36 @@ URL:https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-m
 CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-13-claude-kompakt-vormittagsgruppe-januar-2027@berlin-ai-events
+DTSTAMP:20261225T121325Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Claude Kompakt – "Vormittagsgruppe" (Januar 2027)
+DESCRIPTION:Get up-to-date information at: https://luma.com/ck-vormittag-ja
+ n27  Address: Check event page for more details. https://luma.com/ck-vormi
+ ttag-jan27 Full calendar: https://www.berlinaievents.com/?utm_source=ics&u
+ tm_medium=calendar&utm_campaign=subscribe
+LOCATION:https://luma.com/event/evt-8k1tbXRzG0U4nFM
+URL:https://luma.com/ck-vormittag-jan27
+CATEGORIES:MEETUP
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-claude-kompakt-nachmittagsgruppe-januar-2027@berlin-ai-events
+DTSTAMP:20261225T121325Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Claude Kompakt – "Nachmittagsgruppe" (Januar 2027)
+DESCRIPTION:Get up-to-date information at: https://luma.com/ck-nachmittag-j
+ an27  Address: Check event page for more details. https://luma.com/ck-nach
+ mittag-jan27 Full calendar: https://www.berlinaievents.com/?utm_source=ics
+ &utm_medium=calendar&utm_campaign=subscribe
+LOCATION:https://luma.com/event/evt-dgEgFLttrqaypRc
+URL:https://luma.com/ck-nachmittag-jan27
+CATEGORIES:MEETUP
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-14-jan-14-mcp-agents-and-skills-meetup@berlin-ai-events
-DTSTAMP:20261223T121829Z
+DTSTAMP:20261225T121325Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Jan 14 - MCP\, Agents and Skills Meetup
@@ -41,8 +69,22 @@ URL:https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-m
 CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-14-claude-compact-founding-group-english@berlin-ai-events
+DTSTAMP:20261225T121325Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Claude Compact: founding group (English)
+DESCRIPTION:Get up-to-date information at: https://luma.com/claude-compact-
+ jan27  Address: Check event page for more details. https://luma.com/claude
+ -compact-jan27 Full calendar: https://www.berlinaievents.com/?utm_source=i
+ cs&utm_medium=calendar&utm_campaign=subscribe
+LOCATION:https://luma.com/event/evt-hWWu1jordBecfyB
+URL:https://luma.com/claude-compact-jan27
+CATEGORIES:MEETUP
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-21-jan-21-ai-ml-and-computer-vision-meetup@berlin-ai-events
-DTSTAMP:20261223T121829Z
+DTSTAMP:20261225T121325Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Jan 21 - AI\, ML and Computer Vision Meetup
@@ -58,22 +100,23 @@ URL:https://www.meetup.com/berlin-ai-machine-learning-and-computer-vision-m
 CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-23-search-agents-meetup@berlin-ai-events
-DTSTAMP:20261223T121829Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
+UID:2027-01-24-search-agents-meetup@berlin-ai-events
+DTSTAMP:20261225T121325Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
 SUMMARY:Search & Agents Meetup
 DESCRIPTION:Get up-to-date information at: https://luma.com/search-blr  Add
- ress: Check event page for more details.  Hosted by Qdrant & Geek Room Tea
- m https://luma.com/search-blr Full calendar: https://www.berlinaievents.co
- m/?utm_source=ics&utm_medium=calendar&utm_campaign=subscribe
+ ress: Check event page for more details.  Hosted by Qdrant\, Geek Room Tea
+ m & Paytm Community https://luma.com/search-blr Full calendar: https://www
+ .berlinaievents.com/?utm_source=ics&utm_medium=calendar&utm_campaign=subsc
+ ribe
 LOCATION:https://luma.com/event/evt-5CX055OgRkGnHdv
 URL:https://luma.com/search-blr
 CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-jan-27-physical-ai-ml-and-computer-vision-meetup-purpose-built-robots@berlin-ai-events
-DTSTAMP:20261223T121829Z
+DTSTAMP:20261225T121325Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Jan 27 - Physical AI\, ML and Computer Vision Meetup: Purpose-Built
@@ -91,7 +134,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-09-feb-9-mcp-agents-and-skills-meetup@berlin-ai-events
-DTSTAMP:20261223T121829Z
+DTSTAMP:20261225T121325Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Feb 9 - MCP\, Agents and Skills Meetup
@@ -108,7 +151,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-10-feb-10-physical-ai-meetup-robot-brains-and-models@berlin-ai-events
-DTSTAMP:20261223T121829Z
+DTSTAMP:20261225T121325Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Feb 10 - Physical AI Meetup: Robot Brains and Models
@@ -125,7 +168,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-24-feb-24-physical-ai-meetup-robotic-data-collection@berlin-ai-events
-DTSTAMP:20261223T121829Z
+DTSTAMP:20261225T121325Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Feb 24 - Physical AI Meetup: Robotic Data Collection
@@ -142,7 +185,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-25-feb-25-mcp-agents-and-skills-meetup@berlin-ai-events
-DTSTAMP:20261223T121829Z
+DTSTAMP:20261225T121325Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Feb 25 - MCP\, Agents and Skills Meetup
@@ -159,7 +202,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-10-march-10-physical-ai-meetup-robotic-data-quality-and-evaluation@berlin-ai-events
-DTSTAMP:20261223T121829Z
+DTSTAMP:20261225T121325Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:March 10 - Physical AI Meetup: Robotic Data Quality and Evaluation
@@ -176,7 +219,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-11-march-11-mcp-agents-and-skills-meetup@berlin-ai-events
-DTSTAMP:20261223T121829Z
+DTSTAMP:20261225T121325Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:March 11 - MCP\, Agents and Skills Meetup
@@ -193,7 +236,7 @@ CATEGORIES:MEETUP
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-11-ai-agents-summit-2027@berlin-ai-events
-DTSTAMP:20261223T121829Z
+DTSTAMP:20261225T121325Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:AI Agents Summit 2027
